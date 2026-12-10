@@ -29,6 +29,8 @@ jobs:
           node --check dist/app.js
           node --check dist/creature.js
           node --check dist/worker.js
+          python -m pip install numpy
+          python mobile/test_adapter.py
           python android/bundle_runtime.py
       - name: Configurar ferramentas do SDK Android
         uses: android-actions/setup-android@v3

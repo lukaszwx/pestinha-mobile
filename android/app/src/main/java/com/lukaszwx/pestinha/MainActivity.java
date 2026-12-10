@@ -56,7 +56,7 @@ public final class MainActivity extends Activity {
   });
   web.loadUrl("https://appassets.androidplatform.net/index.html");
  }
- @Override protected void onPause(){if(web!=null){web.evaluateJavascript("if(ready)w.postMessage({type:'save'})",null);web.onPause();}super.onPause();}
- @Override protected void onResume(){super.onResume();if(web!=null)web.onResume();}
+ @Override protected void onPause(){if(web!=null){web.evaluateJavascript("if(window.pestinhaAtivo)window.pestinhaAtivo(false)",null);web.onPause();}super.onPause();}
+ @Override protected void onResume(){super.onResume();if(web!=null){web.onResume();web.evaluateJavascript("if(window.pestinhaAtivo)window.pestinhaAtivo(true)",null);}}
  @Override protected void onDestroy(){if(web!=null){web.destroy();web=null;}super.onDestroy();}
 }
