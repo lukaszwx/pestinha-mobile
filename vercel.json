@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo 'No server dependencies needed'",
+  "buildCommand": "node mobile/build.cjs",
+  "outputDirectory": "dist"
+}

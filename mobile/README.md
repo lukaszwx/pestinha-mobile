@@ -1,0 +1,2 @@
+# Pestinha Mobile — Ghost Edition
+Adaptação experimental para navegadores móveis, baseada no Pestinha de mille-okws, sob GPL-3.0-or-later. O desktop original permanece intacto. Execute `node mobile/build.cjs` na raiz e sirva `dist/` por HTTP. Na Vercel, use raiz do repositório e preset Other. O navegador carrega Pyodide/NumPy via CDN; o núcleo Python original funciona em worker, com memória no localStorage. Não é APK nem overlay Android. A aparência foi redesenhada em SVG; não usa assets do Pokémon.
